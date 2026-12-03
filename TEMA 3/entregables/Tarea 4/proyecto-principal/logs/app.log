@@ -1,0 +1,2 @@
+2026-12-03 17:43:36,160 INFO  es.iesguzmanes.principal.Main - El resultado de sumar(2, 3) es 5
+2026-12-03 17:43:36,162 ERROR es.iesguzmanes.principal.Main - Este es un error provocado a propósito
